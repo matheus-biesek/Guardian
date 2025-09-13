@@ -1,0 +1,20 @@
+import { UsersRepository } from "../interfaces/users.repository";
+
+export class PostgreSqlRepository implements UsersRepository{
+    
+    createUser(user: any): Promise<any> {
+        throw new Error("Method not implemented.");
+    }
+    findById(id: string): Promise<any> {
+        throw new Error("Method not implemented.");
+    }
+    findbyUsername(username: string): Promise<any> {
+        throw new Error("Method not implemented.");
+    }
+    updateUser(id: string, data: any): Promise<any> {
+        throw new Error("Method not implemented.");
+    }
+    deleteUser(id: string): Promise<any> {
+        throw new Error("Method not implemented.");
+    }
+}
