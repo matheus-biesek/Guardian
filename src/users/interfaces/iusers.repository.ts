@@ -1,4 +1,4 @@
-export interface UsersRepository{
+export interface IUsersRepository{
     createUser(user : any): Promise<any>;
     findById(id : string): Promise<any>;
     findbyUsername(username: string): Promise<any>;

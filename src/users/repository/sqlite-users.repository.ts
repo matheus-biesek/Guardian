@@ -1,6 +1,6 @@
-import { UsersRepository } from "../interfaces/users.repository";
+import { IUsersRepository } from "../interfaces/iusers.repository";
 
-export class SqliteUsersRepository implements UsersRepository{
+export class SqliteUsersRepository implements IUsersRepository{
     
     createUser(user: any): Promise<any> {
         throw new Error("Method not implemented.");

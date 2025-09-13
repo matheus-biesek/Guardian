@@ -10,7 +10,7 @@ import { UsersController } from './users.controller';
   providers: [
     UsersService,
     {
-      provide: 'UsersRepository',
+      provide: 'IUsersRepository',
       useFactory: () => {
         if (process.env.NODE_ENV === 'production') {
           return new PostgreSqlRepository();

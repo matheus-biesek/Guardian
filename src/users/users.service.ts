@@ -1,11 +1,11 @@
 import { Injectable, Inject } from '@nestjs/common';
-import type { UsersRepository } from './interfaces/users.repository';
+import type { IUsersRepository } from './interfaces/iusers.repository';
 
 @Injectable()
 export class UsersService {
     
     constructor(
-        @Inject('UsersRepository')
-        private readonly usersRepository: UsersRepository,
+        @Inject('IUsersRepository')
+        private readonly iusersRepository: IUsersRepository,
     ) {}
 }
